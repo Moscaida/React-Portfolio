@@ -154,7 +154,7 @@ const experiences = [
     company_name: "Integrity Staffing Solutions",
     icon: integrity,
     iconBg: "#E6DEDD",
-    date: "Dec 2013 - Apr 20214",
+    date: "Dec 2013 - Apr 2014",
     points: [
       "Successfully trained over 60 new hires in tasks including packing, picking, problem-solving, and B.O.D operations.",
       "Led two crucial leadership roles in the B.O.D (Box on Demand) team, adeptly problem-solving OB barriers during Amazon's busiest business months of 2016.",
